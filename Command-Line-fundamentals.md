@@ -1,7 +1,7 @@
 ### Lets Grok Command Line Fundamentals!
 Commands Covered  
 [GitHub]  
-[[my internal link|internal-ref]]  
+[[my internal link|#### Bash History]]  
   
 
 there are two ways to connect to a server via;  
