@@ -99,54 +99,53 @@ After install check shell list with just **!ca** to recall your **cat** command
 `finney@PneumaToken:~$` **chsh -s /usr/bin/zsh**  - changes your shell to Zshell  
 `Password:`  
   
-`finney@PneumaToken:~$` **grep finney /etc/passwd**  
+`finney@PneumaToken:~$` **grep finney /etc/passwd** - is used to search text. It searches the given file for lines containing a match to the given strings or words.  
 `finney:x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
-`finney@PneumaToken:~$`  
+ 
   
-`finney@PneumaToken:~$ chsh - s /bin/bash` - to change it back to bash  
+`finney@PneumaToken:~$` **chsh - s /bin/bash** - to change shell back to bash  
   
-`finney@PneumaToken ~ % prompt -l`  - to list prompt colour schemes  
+`finney@PneumaToken ~ %` **prompt -l**  - to list prompt colour schemes  
 `Currently available prompt themes:`  
 `adam1 adam2 bart bigfade clint elite2 elite fade fire off oliver pws`  
-`redhat suse walters zefram`  
-`finney@PneumaToken ~ %`  
+`redhat suse walters zefram`   
   
-`finney@PneumaToken ~ % prompt adam1` - to change the colour scheme 
+`finney@PneumaToken ~ %` **prompt adam1** - to select and change your colour scheme 
   
   
 ***
 ####Bash History
-`finney@PneumaToken ~ % `mkdr dir1  
+`finney@PneumaToken ~ % `**mkdr dir1**  
   
-`finney@PneumaToken ~ % pwd` - shows in which folder you are  
+`finney@PneumaToken ~ %` **pwd** - acronym for _p_rint _w_orking _d_irectory shows you in which folder you are  
 `/home/finney`  
   
-`finney@PneumaToken ~ % ls` - lists the folder contents  
+`finney@PneumaToken ~ %` **ls** - lists the folder contents  
 `EthereumCourse  Inbox  node_modules  package.json  package-lock.json`  
   
-`finney@PneumaToken ~ % ls -a`- lists the folder contents & hidden files (.filename)  
+`finney@PneumaToken ~ %` **ls -a-** lists the folder contents & hidden files (.filename)  
 `.              EthereumCourse  node_modules               .zcompdump`  
 `..             .gitconfig      .npm                       .zsh_history`  
 `.bash_history  Inbox           package.json               .zshrc`  
 `.cache         .nano           package-lock.json`  
 `.config        .node-gyp       .sudo_as_admin_successful`  
   
-`finney@PneumaToken ~ %`  !?usr - finds in the history the directory the command was associated with regardless of where you currently are  
+`finney@PneumaToken ~ %`  **!?usr** - finds in the history the directory the command was associated with regardless of where you currently are  
   
-`finney@PneumaToken ~ % mkdir fun ` - create a directory named fun  
-`finney@PneumaToken ~ % cd !$` - !$ uses bash history to recall the name fun  
+`finney@PneumaToken ~ %' **mkdir fun**  - create a directory named fun  
+`finney@PneumaToken ~ %` **cd !$** - !$ uses bash history to recall the name fun  
 `cd fun`  
-`finney@PneumaToken ~/fun % `  
+`finney@PneumaToken ~/fun % `  - now showing you directory "fun"
   
-'finney@PneumaToken ~ % history' - displays your command history  
+`finney@PneumaToken ~ %` **history** - lists your command history  
   
-`finney@PneumaToken ~ % HISTCONTROL=erasedups` erases duplicates in your command history  
+`finney@PneumaToken ~ %` **HISTCONTROL=erasedups** erases duplicates in your command history list  
 
-`finney@PneumaToken ~ % history -c` - clears your command history  
+`finney@PneumaToken ~ %` **history -c** - clears your command history  
 
-`finney@PneumaToken ~ % history -w` - then writes blank over your cleared your command history  
+`finney@PneumaToken ~ %` **history -w** - then writes blank over your cleared your command history  
   
-[Ctrl]+[R] - reverse search command history then either [Enter] to run the command [Esc] to edit the command
+**[Ctrl]+[R]** - reverse search command history then either **[Enter]** to run the command **[Esc]** to edit the command
   
 ***
 #### Summary
