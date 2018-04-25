@@ -137,7 +137,7 @@ After install check shell list with just `!ca` to recall your `cat` command
   
   
 ***
-####Bash History
+#### Bash History
 >finney@PneumaToken ~ %`mkdr dir1`  
   
 >finney@PneumaToken ~ %`pwd` - acronym for _p_rint _w_orking _d_irectory shows you in which folder you are  
