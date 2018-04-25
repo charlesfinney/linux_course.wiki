@@ -36,7 +36,8 @@ Lets login shall we
   
 >finney@PneumaToken:~$ `exit` or `logout` or `[Ctrl]+[D]`  - to end your session  
   
-To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu 
+To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu  
+  
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_right_ckick.png|alt=right click PuTTY]]
   
 from this new session you can now login again 
@@ -84,74 +85,75 @@ Bash is not the only shell there are more command-line environments for you
   
 installing [Z shell](http://www.zsh.org), Zee cool kids get the [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH/_edit) shell framework.    
   
-`finney@PneumaToken:~$` **sudo apt-get install zsh**  
-`[sudo] password for finney:`  
-`Reading package lists... Done`  
+>finney@PneumaToken:~$`sudo apt-get install zsh`  
+>[sudo] password for finney:  
+>Reading package lists... Done  
+>etc...  
   
-After install check shell list with just **!ca** to recall your **cat** command  
+After install check shell list with just `!ca` to recall your `cat` command  
 
-`finney@PneumaToken:~$` **!ca**  
-`cat /etc/shells`  
-`# /etc/shells: valid login shells`  
-`/bin/sh`  
-`/bin/dash`  
-`/bin/bash`  
-`/bin/rbash`  
-`/usr/bin/tmux`  
-`/usr/bin/screen`  
-`/bin/zsh`  - here Zshell
-`/usr/bin/zsh`  
+>finney@PneumaToken:~$`!ca`  
+>cat /etc/shells  
+># /etc/shells: valid login shells  
+>/bin/sh  
+>/bin/dash  
+>/bin/bash  
+>/bin/rbash  
+>/usr/bin/tmux  
+>/usr/bin/screen  
+>/bin/zsh  - here Zshell
+>/usr/bin/zsh  
   
-`finney@PneumaToken:~$` **chsh -s /usr/bin/zsh**  - changes your shell to Zshell  
-`Password:`  
+>finney@PneumaToken:~$`chsh -s /usr/bin/zsh`  - changes your shell to Zshell  
+>Password:********  
   
-`finney@PneumaToken:~$` **grep finney /etc/passwd** - is used to search text. It searches the given file for lines containing a match to the given strings or words.  
-`finney:x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
+>finney@PneumaToken:~$`grep finney /etc/passwd` - is used to search text. It searches the given file for lines containing a match to the given strings or words.  
+>finney:x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
  
   
-`finney@PneumaToken:~$` **chsh - s /bin/bash** - to change shell back to bash  
+>finney@PneumaToken:~$`chsh - s /bin/bash` - to change shell back to bash  
   
-`finney@PneumaToken ~ %` **prompt -l**  - to list prompt colour schemes  
-`Currently available prompt themes:`  
-`adam1 adam2 bart bigfade clint elite2 elite fade fire off oliver pws`  
-`redhat suse walters zefram`   
+>finney@PneumaToken ~ %` `prompt -l`  - to list prompt colour schemes  
+>Currently available prompt themes:  
+>adam1 adam2 bart bigfade clint elite2 elite fade fire off oliver pws  
+>redhat suse walters zefram   
   
-`finney@PneumaToken ~ %` **prompt adam1** - to select and change your colour scheme 
+>finney@PneumaToken ~ %`prompt adam1` - to select and change your colour scheme 
   
   
 ***
 ####Bash History
-`finney@PneumaToken ~ % `**mkdr dir1**  
+>finney@PneumaToken ~ %`mkdr dir1`  
   
-`finney@PneumaToken ~ %` **pwd** - acronym for _p_rint _w_orking _d_irectory shows you in which folder you are  
-`/home/finney`  
+>finney@PneumaToken ~ %`pwd` - acronym for _p_rint _w_orking _d_irectory shows you in which folder you are  
+>/home/finney  
   
-`finney@PneumaToken ~ %` **ls** - lists the folder contents  
-`EthereumCourse  Inbox  node_modules  package.json  package-lock.json`  
+>finney@PneumaToken ~ %`ls` - lists the folder contents  
+>EthereumCourse  Inbox  node_modules  package.json  package-lock.json  
   
-`finney@PneumaToken ~ %` **ls -a-** lists the folder contents & hidden files (.filename)  
-`.              EthereumCourse  node_modules               .zcompdump`  
-`..             .gitconfig      .npm                       .zsh_history`  
-`.bash_history  Inbox           package.json               .zshrc`  
-`.cache         .nano           package-lock.json`  
-`.config        .node-gyp       .sudo_as_admin_successful`  
+>finney@PneumaToken ~ %`ls -a-` lists the folder contents & hidden files (.filename)  
+>.              EthereumCourse  node_modules               .zcompdump  
+>..             .gitconfig      .npm                       .zsh_history  
+>.bash_history  Inbox           package.json               .zshrc  
+>.cache         .nano           package-lock.json  
+>.config        .node-gyp       .sudo_as_admin_successful  
   
-`finney@PneumaToken ~ %`  **!?usr** - finds in the history the directory the command was associated with regardless of where you currently are  
+>finney@PneumaToken ~ %`!?usr` - finds in the history the directory the command was associated with regardless of where you currently are  
   
-`finney@PneumaToken ~ %' **mkdir fun**  - create a directory named fun  
-`finney@PneumaToken ~ %` **cd !$** - !$ uses bash history to recall the name fun  
-`cd fun`  
-`finney@PneumaToken ~/fun % `  - now showing you directory "fun"
+>finney@PneumaToken ~ %'mkdir fun`  - create a directory named fun  
+>finney@PneumaToken ~ %`cd !$` - !$ uses bash history to recall the name fun  
+>cd fun`  
+>finney@PneumaToken ~/fun %  - now showing you directory "fun"
   
-`finney@PneumaToken ~ %` **history** - lists your command history  
+>finney@PneumaToken ~ %`history` - lists your command history  
   
-`finney@PneumaToken ~ %` **HISTCONTROL=erasedups** erases duplicates in your command history list  
+>finney@PneumaToken ~ %`HISTCONTROL=erasedups` erases duplicates in your command history list  
 
-`finney@PneumaToken ~ %` **history -c** - clears your command history  
+>finney@PneumaToken ~ %`history -c` - clears your command history  
 
-`finney@PneumaToken ~ %` **history -w** - then writes blank over your cleared your command history  
+`finney@PneumaToken ~ %`history -w` - then writes blank over your cleared your command history  
   
-**[Ctrl]+[R]** - reverse search command history then either **[Enter]** to run the command **[Esc]** to edit the command
+`[Ctrl]+[R]` - reverse search command history then either `[Enter]` to run the command `[Esc]` to edit the command
   
 ***
 #### Summary
