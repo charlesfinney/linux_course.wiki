@@ -80,6 +80,7 @@ ___
 #### Different Shells
 Bash is not the only shell there are more command-line environments for you  
   
+`cat /etc/shells` - lists your shells 
 >finney@PneumaToken:~$`cat /etc/shells`  
 >\# /etc/shells: valid login shells  
 >/bin/sh  
@@ -91,8 +92,9 @@ Bash is not the only shell there are more command-line environments for you
   
 installing [Z shell](http://www.zsh.org), Zee cool kids get the [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH/_edit) shell framework.    
   
+`sudo apt-get install zsh` - this command gets and installs Z shell 
 >finney@PneumaToken:~$`sudo apt-get install zsh`  
->[sudo] password for finney:  
+>[sudo] password for finney:`*******` 
 >Reading package lists... Done  
 >etc...  
   
@@ -100,7 +102,7 @@ After install check shell list with just `!ca` to recall your `cat` command
 
 >finney@PneumaToken:~$`!ca`  
 >cat /etc/shells  
-># /etc/shells: valid login shells  
+>\# /etc/shells: valid login shells  
 >/bin/sh  
 >/bin/dash  
 >/bin/bash  
@@ -110,11 +112,14 @@ After install check shell list with just `!ca` to recall your `cat` command
 >/bin/zsh  - here Zshell
 >/usr/bin/zsh  
   
+`chsh -s /usr/bin/zsh`  - changes your shell to Zshell  
+  
 >finney@PneumaToken:~$`chsh -s /usr/bin/zsh`  - changes your shell to Zshell  
 >Password:********  
   
->finney@PneumaToken:~$`grep finney /etc/passwd` - is used to search text. It searches the given file for lines containing a match to the given strings or words.  
->finney:x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
+`grep finney /etc/passwd` - is used to search text. It searches the given file for lines containing a match to the given strings or words.   
+>finney@PneumaToken:~$`grep finney /etc/passwd`  
+>finney:\x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
  
   
 >finney@PneumaToken:~$`chsh - s /bin/bash` - to change shell back to bash  
