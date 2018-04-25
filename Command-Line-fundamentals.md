@@ -1,4 +1,4 @@
-## Lets Grok Command Line Fundamentals!
+### Lets Grok Command Line Fundamentals!
 
 there are two ways to connect to a server via;  
   
