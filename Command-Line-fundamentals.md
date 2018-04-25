@@ -1,77 +1,90 @@
+Lets Grok Command Line Fundamentals!
 
+there are two ways to connect to a server via;  
+  
+**Physical Consoles** - if your in front of the actual computer which is the server
 [Ctrl]+[Alt]+[F1] or [F2] etc  - switch between different terminals  
   
-After installing PuTTY fill out your Host name with your your IP Address,and  add port 22. In the Saved Session input box give your session a name of the server your connecting to. then hit the [Save] your session button, so you can select and [Load] it next time.
+**Pseudo Consoles** - connecting to a server over the internet  
+after downloading and installing [Putty](https://putty.org/) or cool and wise kids use [Bitvise](https://www.bitvise.com/ssh-client-download)  
+  
+Fill out your Host name with your **IP Address**, and add **22** as your port.  
+  
+Next in the Saved Session input box give your session a **sessionname** of the server your connecting to.  
+  
+then hit the **[Save]** your session button, so you can select and **[Load]** it next time you PuTTY.
   
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=PuTTY configuration]]
 
-`login as:`yourname  
-`password:`yourpassword  
+`login as:`**yourname**  
+`password:`**yourpassword**  
 `finney@PneumaToken:~$ ` = username@servername:~$  
-
-`finney@PneumaToken:~$ tty`  
+  
+command **tty** - is a regular terminal device (the console on your server, for example)
+`finney@Pneumaoken:~$`` **tty**  
 `/dev/pts/0`  
 
-`finney@PneumaToken:~$ who` or `w`  
+`finney@PneumaToken:~$ **who**` shows you who is on the server with you
 `finney   pts/0        2018-04-24 22:18 (100.2.81.42)` - (100.2.81.42) = IP Address of client  
-`finney@PneumaToken:~$ exit or logout or [Ctrl]+[D]`  - to end your session  
+  
+`finney@PneumaToken:~$ **exit** or **logout** or [Ctrl]+[D]`  - to end your session  
   
 To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu 
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_right_ckick.png|alt=right click PuTTY]]
-
-`finney@PneumaToken:~$ who`  
+  
+from this new session you can login again 
+  
+The command **who** now shows you logged in twice
+`finney@PneumaToken:~$` **who**  
 `finney   pts/0        2018-04-24 23:13 (100.2.81.42)`  
 `finney   pts/1        2018-04-24 23:14 (100.2.81.42)`  
   
-the smaller the command w the grater the output
+the smaller the command **w** the greater the output
      
-`finney@PneumaToken:~$ w`   
+`finney@PneumaToken:~$' **w**  
 `23:22:05 up 3 days,  9:48,  2 users,  load average: 0.06, 0.05, 0.00`  
 `USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT`  
 `finney   pts/0    100.2.81.42      23:13    8:05   0.13s  0.13s -bash`  
 `finney   pts/1    100.2.81.42      23:14    1.00s  0.20s  0.01s w`  
 `finney@PneumaToken:~$`  
   
-[Ctrl]+[L] = clear screen  
+**[Ctrl]+[L]** = clears your screen  
   
-[Tab] = auto complete after typing the first letter [T]  
+**[Tab]** = auto complete after typing the first letter of a file or directory  
   
-`finney@PneumaToken:~$ echo $SSH_TTY`  
+`finney@PneumaToken:~$` Type **echo $SSH_T** then hit [Tab] to autocomplete      **echo $SSH_TTY**  
 `/dev/pts/0`  
-`finney@PneumaToken:~$`  
   
-[UPARROW] key = toggles through previous commands that you can then edit  
+**[UPARROW]** key = toggles through previous commands that you can then execute or even edit  
    
-`finney@PneumaToken:~$ echo $SSH_CONNECTION`  
+`fnney@PneumaToken:~$` **echo $SSH_CONNECTION**  
 `100.2.81.42 59265 165.227.96.238 22` = your IP Address & port 59265 and servers IP Address & port  
-`finney@PneumaToken:~$`  
   
-`finney@PneumaToken:~$ echo $SSH_CLIENT`  
+`finney@PneumaToken:~$` **echo $SSH_CLIENT**  
 `100.2.81.42 59265 22` = just your IP Address & port  
-`finney@PneumaToken:~$`  
+    
  ***
 #### Different Shells
 Bash is not the only shell there are more command-line environments for you  
   
-`finney@PneumaToken:~$ cat /etc/shells`  
+`finney@PneumaToken:~$` **cat /etc/shells**  
 `# /etc/shells: valid login shells`  
 `/bin/sh`  
 `/bin/dash`  
 `/bin/bash`  
 `/bin/rbash`  
 `/usr/bin/tmux`  
-`/usr/bin/screen`  
-`finney@PneumaToken:~$`  
+`/usr/bin/screen`    
   
 installing Zshell  
   
-`finney@PneumaToken:~$ sudo apt-get install zsh`  
+`finney@PneumaToken:~$` **sudo apt-get install zsh**  
 `[sudo] password for finney:`  
 `Reading package lists... Done`  
   
-After install check shell list with just "!ca" to recall your cat command  
+After install check shell list with just **!ca** to recall your **cat** command  
 
-`finney@PneumaToken:~$ !ca`  
+`finney@PneumaToken:~$` **!ca**  
 `cat /etc/shells`  
 `# /etc/shells: valid login shells`  
 `/bin/sh`  
@@ -82,12 +95,11 @@ After install check shell list with just "!ca" to recall your cat command
 `/usr/bin/screen`  
 `/bin/zsh`  - here Zshell
 `/usr/bin/zsh`  
-`finney@PneumaToken:~$`  
   
-`finney@PneumaToken:~$ chsh -s /usr/bin/zsh`  
+`finney@PneumaToken:~$` **chsh -s /usr/bin/zsh**  - changes your shell to Zshell  
 `Password:`  
   
-`finney@PneumaToken:~$ grep finney /etc/passwd`  
+`finney@PneumaToken:~$` **grep finney /etc/passwd**  
 `finney:x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
 `finney@PneumaToken:~$`  
   
