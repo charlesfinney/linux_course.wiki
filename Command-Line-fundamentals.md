@@ -2,15 +2,15 @@
 
 there are two ways to connect to a server via;  
   
-**Physical Consoles** - if your in front of the actual computer which is the server
-[Ctrl]+[Alt]+[F1] or [F2] etc  - switch between different terminals  
+**Physical Consoles** - if your in front of the actual computer which is the server  
+use **[Ctrl]+[Alt]+[F1]** or **[F2]** etc  - switch between different terminals  
   
 **Pseudo Consoles** - connecting to a server over the internet  
 after downloading and installing [Putty](https://putty.org/) or cool and wise kids use [Bitvise](https://www.bitvise.com/ssh-client-download)  
   
 Fill out your Host name with your **IP Address**, and add **22** as your port.  
   
-Next in the Saved Session input box give your session a **sessionname** of the server your connecting to.  
+Next in the Saved Session input box give your session a **session name** of the server your connecting to.  
   
 then hit the **[Save]** your session button, so you can select and **[Load]** it next time you PuTTY.
   
