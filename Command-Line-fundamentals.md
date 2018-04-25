@@ -17,20 +17,22 @@ then hit the **[Save]** your session button, so you can select and **[Load]** it
   
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=PuTTY configuration]]
   
+##### Please Note once at the Command prompt: use `[right click]` on your mouse to `[Ctrl]+[V]` or paste  
   
 Lets login shall we  
-`login as:`**yourname**  
-`password:`**yourpassword**  
-`finney@PneumaToken:~$ ` = username@servername:~$  "$" abbreviates the type of shell you are using, more later.  
+>login as:`yourname`  
+>password:`**********`  
   
-command **tty** - is a regular terminal device (the console on your server, for example)
-`finney@Pneumaoken:~$`` **tty**  
-`/dev/pts/0`  
+##### Please Note finney@PneumaToken:~  = username@servername:~  "$" abbreviates the type of shell you are using, more later.  
+  
+command `tty` - is a regular terminal device (the console on your server, for example)
+>finney@Pneumaoken:~$ `tty`  
+>/dev/pts/0  
 
-`finney@PneumaToken:~$ **who**` shows you who is on the server with you
-`finney   pts/0        2018-04-24 22:18 (100.2.81.42)` - (100.2.81.42) = IP Address of client  
+>finney@PneumaToken:~$ `who` shows you who is on the server with you
+>finney   pts/0        2018-04-24 22:18 (100.2.81.42)` - (100.2.81.42) = IP Address of client  
   
-`finney@PneumaToken:~$ **exit** or **logout** or [Ctrl]+[D]`  - to end your session  
+>finney@PneumaToken:~$ `exit` or `logout` or `[Ctrl]+[D]`  - to end your session  
   
 To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu 
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_right_ckick.png|alt=right click PuTTY]]
