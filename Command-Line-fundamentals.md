@@ -1,6 +1,8 @@
 
 [Ctrl]+[Alt]+[F1] or [F2] etc  - switch between different terminals  
-
+  
+[[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=right configruring PuTTY]]
+  
 `login as:`yourname  
 `password:`yourpassword  
 `finney@PneumaToken:~$ ` = username@servername:~$  
