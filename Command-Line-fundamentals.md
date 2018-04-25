@@ -81,7 +81,7 @@ ___
 Bash is not the only shell there are more command-line environments for you  
   
 >finney@PneumaToken:~$`cat /etc/shells`  
-># /etc/shells: valid login shells  
+>\# /etc/shells: valid login shells  
 >/bin/sh  
 >/bin/dash  
 >/bin/bash  
