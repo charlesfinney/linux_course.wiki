@@ -115,21 +115,25 @@ After install check shell list with just `!ca` to recall your `cat` command
 `chsh -s /usr/bin/zsh`  - changes your shell to Zshell  
   
 >finney@PneumaToken:~$`chsh -s /usr/bin/zsh`  - changes your shell to Zshell  
->Password:********  
+>Password:`********`  
   
 `grep finney /etc/passwd` - is used to search text. It searches the given file for lines containing a match to the given strings or words.   
+  
 >finney@PneumaToken:~$`grep finney /etc/passwd`  
->finney:\x:1001:100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
+>finney:\x:1001:\100::/home/finney:/usr/bin/zsh` - now shell changed to Zshell    
  
+`chsh - s /bin/bash` - to change shell back to bash  
   
->finney@PneumaToken:~$`chsh - s /bin/bash` - to change shell back to bash  
+>finney@PneumaToken:~$`chsh - s /bin/bash`    
   
->finney@PneumaToken ~ %` `prompt -l`  - to list prompt colour schemes  
+`prompt -l`  - to list prompt colour schemes  
+>finney@PneumaToken ~ %`prompt -l`  
 >Currently available prompt themes:  
 >adam1 adam2 bart bigfade clint elite2 elite fade fire off oliver pws  
 >redhat suse walters zefram   
   
->finney@PneumaToken ~ %`prompt adam1` - to select and change your colour scheme 
+`prompt adam1` - to select and change your colour scheme  
+>finney@PneumaToken ~ %`prompt adam1` 
   
   
 ***
