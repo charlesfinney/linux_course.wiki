@@ -1,8 +1,10 @@
 
 [Ctrl]+[Alt]+[F1] or [F2] etc  - switch between different terminals  
   
-[[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=configruring PuTTY set up]]
+After installing PuTTY fill out your Host name with your your IP Address,and  add port 22. In the Saved Session input box give your session a name of the server your connecting to. then hit the [Save] your session button, so you can select and [Load] it next time.
   
+[[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=PuTTY configuration]]
+
 `login as:`yourname  
 `password:`yourpassword  
 `finney@PneumaToken:~$ ` = username@servername:~$  
@@ -11,7 +13,7 @@
 `/dev/pts/0`  
 
 `finney@PneumaToken:~$ who` or `w`  
-`finney   pts/0        2018-04-24 22:18 (100.2.81.42)` - (100.2.81.42) = IP of client  
+`finney   pts/0        2018-04-24 22:18 (100.2.81.42)` - (100.2.81.42) = IP Address of client  
 `finney@PneumaToken:~$ exit or logout or [Ctrl]+[D]`  - to end your session  
   
 To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu 
@@ -41,11 +43,11 @@ the smaller the command w the grater the output
 [UPARROW] key = toggles through previous commands that you can then edit  
    
 `finney@PneumaToken:~$ echo $SSH_CONNECTION`  
-`100.2.81.42 59265 165.227.96.238 22` = your IP & port 59265 and servers IP & port  
+`100.2.81.42 59265 165.227.96.238 22` = your IP Address & port 59265 and servers IP Address & port  
 `finney@PneumaToken:~$`  
   
 `finney@PneumaToken:~$ echo $SSH_CLIENT`  
-`100.2.81.42 59265 22` = just your IP & port  
+`100.2.81.42 59265 22` = just your IP Address & port  
 `finney@PneumaToken:~$`  
  ***
 #### Different Shells
