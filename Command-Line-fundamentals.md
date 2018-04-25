@@ -34,22 +34,24 @@ Lets login shall we
 >finney   pts/0        2018-04-24 22:18 (100.2.81.42)  
 (100.2.81.42) = IP Address of client  
   
->finney@PneumaToken:~$ `exit` or `logout` or `[Ctrl]+[D]`  - to end your session  
+`exit` or `logout` or `[Ctrl]+[D]`  - to end your session 
+>finney@PneumaToken:~$ `exit` or `logout` or `[Ctrl]+[D]`  
   
-To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu  
+To start another duplicate session `right click` on top left corner PuTTY icon for dropdown menu  
   
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_right_ckick.png|alt=right click PuTTY]]
   
 from this new session you can now login again 
   
-Now the same `who`command shows your logged in twice.  
->finney@PneumaToken:~$` `who`  
+Now the same `who` command shows your logged in twice.  
+  
+>finney@PneumaToken:~$`who`  
 >finney   pts/0        2018-04-24 23:13 (100.2.81.42)  
 >finney   pts/1        2018-04-24 23:14 (100.2.81.42)  
   
 the smaller the command `w` the greater the output
      
->finney@PneumaToken:~$` `w`  
+>finney@PneumaToken:~$`w`  
 >23:22:05 up 3 days,  9:48,  2 users,  load average: 0.06, 0.05, 0.00  
 >USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT  
 >finney   pts/0    100.2.81.42      23:13    8:05   0.13s  0.13s -bash  
@@ -59,16 +61,20 @@ the smaller the command `w` the greater the output
   
 `[Tab]` = auto complete after typing the first letter of a file or directory  
   
->finney@PneumaToken:~$`echo $SSH_T` then hit [Tab] to autocomplete `echo $SSH_TTY`  
+>finney@PneumaToken:~$`echo $SSH_T` then hit `[Tab]` to autocomplete `echo $SSH_TTY`  
 >/dev/pts/0  
   
 `[UPARROW]` key = toggles through previous commands that you can then execute or even edit  
    
->fnney@PneumaToken:~$ `echo $SSH_CONNECTION`  
->100.2.81.42 59265 165.227.96.238 22 = your IP Address & port 59265 and servers IP Address & port  
+`echo $SSH_CONNECTION` = displays your IP Address & port 59265 and servers IP Address & port  
   
->finney@PneumaToken:~$`echo $SSH_CLIENT`  
->100.2.81.42 59265 22 = just your IP Address & port  
+>fnney@PneumaToken:~$ `echo $SSH_CONNECTION`    
+>100.2.81.42 59265 165.227.96.238 22  
+  
+`echo $SSH_CLIENT`= just your IP Address & port  
+  
+>finney@PneumaToken:~$`echo $SSH_CLIENT`   
+>100.2.81.42 59265 22    
     
 ___
 #### Different Shells
