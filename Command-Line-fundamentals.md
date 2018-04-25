@@ -8,17 +8,20 @@ use **[Ctrl]+[Alt]+[F1]** or **[F2]** etc  - switch between different terminals
 **Pseudo Consoles** - connecting to a server over the internet  
 after downloading and installing [Putty](https://putty.org/) or cool and wise kids use [Bitvise](https://www.bitvise.com/ssh-client-download)  
   
-Fill out your Host name with your **IP Address**, and add **22** as your port.  
+  
+First fill out your Host name with your **IP Address**, and add **22** as your port.  
   
 Next in the Saved Session input box give your session a **session name** of the server your connecting to.  
   
 then hit the **[Save]** your session button, so you can select and **[Load]** it next time you PuTTY.
   
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_configuration.png|alt=PuTTY configuration]]
-
+  
+  
+Lets login shall we  
 `login as:`**yourname**  
 `password:`**yourpassword**  
-`finney@PneumaToken:~$ ` = username@servername:~$  
+`finney@PneumaToken:~$ ` = username@servername:~$  "$" abbreviates the type of shell you are using, more later.  
   
 command **tty** - is a regular terminal device (the console on your server, for example)
 `finney@Pneumaoken:~$`` **tty**  
@@ -32,21 +35,20 @@ command **tty** - is a regular terminal device (the console on your server, for 
 To start another duplicate session (right click) on top left corner PuTTY icon for dropdown menu 
 [[https://github.com/charlesfinney/0000_schedule/blob/master/images/PuTTY_right_ckick.png|alt=right click PuTTY]]
   
-from this new session you can login again 
+from this new session you can now login again 
   
-The command **who** now shows you logged in twice
+Now the command **who** now shows you logged in twice  
 `finney@PneumaToken:~$` **who**  
 `finney   pts/0        2018-04-24 23:13 (100.2.81.42)`  
 `finney   pts/1        2018-04-24 23:14 (100.2.81.42)`  
   
 the smaller the command **w** the greater the output
      
-`finney@PneumaToken:~$' **w**  
+`finney@PneumaToken:~$` **w**  
 `23:22:05 up 3 days,  9:48,  2 users,  load average: 0.06, 0.05, 0.00`  
 `USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT`  
 `finney   pts/0    100.2.81.42      23:13    8:05   0.13s  0.13s -bash`  
-`finney   pts/1    100.2.81.42      23:14    1.00s  0.20s  0.01s w`  
-`finney@PneumaToken:~$`  
+`finney   pts/1    100.2.81.42      23:14    1.00s  0.20s  0.01s w`   
   
 **[Ctrl]+[L]** = clears your screen  
   
