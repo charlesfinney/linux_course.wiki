@@ -1,4 +1,8 @@
 ### Lets Grok Command Line Fundamentals!
+Commands Covered  
+[GitHub]  
+[[my internal link|internal-ref]]  
+  
 
 there are two ways to connect to a server via;  
   
@@ -135,7 +139,7 @@ After install check shell list with just `!ca` to recall your `cat` command
 `prompt adam1` - to select and change your colour scheme  
 >finney@PneumaToken ~ %`prompt adam1` 
   
-  
+  internal-ref
 ***
 #### Bash History
 >finney@PneumaToken ~ %`mkdr dir1`  
