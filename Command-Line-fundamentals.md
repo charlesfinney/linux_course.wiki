@@ -1,4 +1,6 @@
 ### Lets Grok Command Line Fundamentals!
+Step by Step tutorial  
+  
 Commands Covered  
 [GitHub]  
 [[my internal link|#### Bash History]]  
