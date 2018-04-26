@@ -10,7 +10,9 @@ there are two ways to connect to a server via;
 use `[Ctrl]+[Alt]+[F1]` or `[F2]` etc  - switch between different terminals  
   
 **Pseudo Consoles** - connecting to a server over the internet  
-after downloading and installing [Putty](https://putty.org/) or cool and wise kids use [Bitvise](https://www.bitvise.com/ssh-client-download) set it up like this  
+after downloading and installing [Putty](https://putty.org/) or cool and wise kids use [Bitvise](https://www.bitvise.com/ssh-client-download)  
+  
+set it up like this  
   
   
 1. First fill out your Host name with your **IP Address**, and add **22** as your port.  
