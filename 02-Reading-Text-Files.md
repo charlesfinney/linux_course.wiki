@@ -6,10 +6,10 @@ Cat Head Tail
 Cut Less Sort  
   
 ### Right tool for the right Job  
-  `Head` - Display the top **n** lines Example: `Head -n3` shows the top three lines.  
-`tail` - Displays the bottom **n** lines - Example: `tail -n3 shows the bottom three lines.
-`Cat`- Displays   
-`Cut` - Displays by removing certain columns Example: 
+  `Head` - Display the top **n** lines Example: `Head -n3` shows the top three lines.   
+`tail` - Displays the bottom **n** lines - Example: `tail -n3` shows the bottom three lines.  
+`cat`- Displays  
+`cut` - Displays by removing certain columns Example:  
 `less` - to page through a longer file.  
 `sort` - organize our data into columns Example in Alphabetical or numerical format or even reverse order
   
