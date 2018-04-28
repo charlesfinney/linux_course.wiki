@@ -31,7 +31,7 @@ Lets login shall we
 >login as:`yourname`  
 >password:`**********`  
   
-##### Please Note finney@PneumaToken:~  = username@servername:~  "$" abbreviates the type of shell you are using, more later.  
+##### Please Note finney@PneumaToken:~  = username@servername:~  the tilde key "~" indicates you are in your home directory and "$" abbreviates the type of shell interface you are using, more on that later.  
   
 `tty` - is a regular terminal device (the console on your server, for example)
 >finney@Pneumaoken:~$ `tty`  
