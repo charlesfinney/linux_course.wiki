@@ -1,6 +1,6 @@
 ## Command Line fundamentals II
-Reading Text Files  
-
+02 Reading Text Files  
+[[my internal link|internal-ref]]
 First there are many ways to read files in Linux.  
 Cat Head Tail  
 Cut Less Sort  
@@ -33,4 +33,7 @@ After logging on to an SSH, lets find ourselves, with **pwd** or **p**rint **w**
 >finney@PneumaToken ~/grokking-command-line % `cd files`  
 >finney@PneumaToken ~/grokking-command-line/files % `ls`  
 >testfile.txt  
->finney@PneumaToken ~/grokking-command-line/files % 
+  
+`[Ctrl]` & `[l]` - clears your screen
+>finney@PneumaToken ~/grokking-command-line/files % `[Ctrl]` & `[l]`
+internal-ref
