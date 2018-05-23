@@ -1,5 +1,5 @@
 Ubuntu One is the new trending app which caters 5 GB (free) online storage space to the users, popularly known as “Ubuntu Personal Cloud”. This App is very similar to the existing Apps like iCloud, Google Music, Skydrive, Live Mesh etc. For your information, the codes at the client side of the application is written in the language called ‘Python’ and this Apps works on operating systems like Ubuntu, Windows, iOS and Android. See the comparison between Ubuntu Cloud and Apple iCloud.
-
+## ![Ubuntu One](https://github.com/charlesfinney/linux_course/blob/master/page_media/images/ubuntu_one.jpg)
 Just one apps for all devices.
  Ubuntu one is very instant and has better features than other contending Apps. You can expect your data to be accessed from any of your systems at any point of time, provided you have an Ubuntu one account and have shared the data in your Ubuntu Personal Cloud.
 è Sync your data from a device and instantly find it available on rest of your devices.
