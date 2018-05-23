@@ -9,7 +9,7 @@ Few of the interesting swipes which can bring smile on your face are as follows:
 2) Right edge to Left edge: With every time you perform this swipe across the screen, you will switch yourself to the App running before the current App. You keep swiping in this fashion and the switching of Apps will continue, flashing all the previously active Apps in a specific order.
 3) Swipe up from the Bottom edge: Pull-ups the control-options of an App. This way only the content captures the screen and controls come and go only when the user swipes for it.
   
-## ![ubuntu on phone](https://github.com/charlesfinney/linux_course/blob/master/page_media/images/ubuntu_screen.jpg)  
+## ![ubuntu on phone](https://github.com/charlesfinney/linux_course/blob/master/page_media/images/ubuntu_phone_screen.jpg)  
 
 A few other highlights:
 1) Blistering fast searches made and the search-results have the contents not just from your phone storage but also all from the internet in an adorned manner.
