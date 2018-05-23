@@ -9,14 +9,14 @@ Your project’s name is the first thing people will see upon scrolling down to 
 A description of your project follows. A good description is clear, short, and to the point. Describe the importance of your project, and what it does.
 
 ## Table of Contents: 
-[Solidity tutorials](#solidity-tutorials)
-[Usage](#usage)
-[Contributing](#contributing)
-[Solidity tutorials](#solidity-tutorials)
-[Solidity tutorials](#solidity-tutorials)
-[Credits](#credits)
 [Solidity tutorials](#solidity-tutorials)  
-
+[Usage](#usage)  
+[Contributing](#contributing)  
+[Solidity tutorials](#solidity-tutorials)  
+[Solidity tutorials](#solidity-tutorials)  
+[Credits](#credits)  
+[Solidity tutorials](#solidity-tutorials)  
+  
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
 
